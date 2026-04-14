@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Georgia", serif;
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+  
+  --color-editorial-bg: #F9F8F6;
+  --color-editorial-sidebar: #FFFFFF;
+  --color-editorial-ink: #1A1A1A;
+  --color-editorial-accent: #2D5BFF;
+  --color-editorial-border: #E5E2DE;
+  --color-editorial-muted: #807D77;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-editorial-bg);
+    color: var(--color-editorial-ink);
+    font-family: var(--font-sans);
+  }
+
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #d1d5db;
+    border-radius: 10px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #9ca3af;
+  }
+}

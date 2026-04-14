@@ -1,0 +1,6 @@
+{
+  "name": "LinkedIn Viral Article Generator",
+  "description": "A standalone web application to generate high-performing, viral LinkedIn articles and posts using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Content Generation", "LinkedIn Optimization"]
+}
